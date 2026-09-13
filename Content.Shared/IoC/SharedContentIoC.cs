@@ -1,6 +1,7 @@
-﻿using Content.Shared._Floof.Humanoid;
+using Content.Shared._Floof.Humanoid;
 using Content.Shared.Humanoid.Markings;
 using Content.Shared.Localizations;
+using Content.Shared.Body;
 
 namespace Content.Shared.IoC
 {
@@ -13,6 +14,7 @@ namespace Content.Shared.IoC
 
             // Begin Euphoria additions
             deps.Register<IHumanoidProfileMigrationsManager, HumanoidProfileMigrationsManager>();
+            IoCManager.Register<IOrganManipulator, OrganManipulator>();
             // End Euphoria additions
         }
     }
