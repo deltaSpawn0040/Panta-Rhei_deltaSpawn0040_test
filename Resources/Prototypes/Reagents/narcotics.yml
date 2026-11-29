@@ -262,7 +262,7 @@
   - !type:PlantAdjustHealth
     amount: -1
   metabolisms:
-    Bloodstream:
+    Bloodstream: &THCMetabolism # Euphoria - YAML anchor to make THC smoking and edibles function properly.
       effects:
       - !type:ModifyStatusEffect
         effectProto: StatusEffectSeeingRainbow
@@ -281,6 +281,8 @@
         time: 25 # 4.16 minutes of pain suppression per 5u (5u / 0.5 * 25 / 60)
         type: Add
       # END DeltaV
+    Digestion: *THCMetabolism # Euphoria - Edibles now make you high
+    Respiration: *THCMetabolism # Euphoria - Smoke weed every day
 
 - type: reagent
   id: Nicotine
@@ -350,12 +352,12 @@
   flavor: bitter
   color: "#63806e"
   metabolisms:
-    Bloodstream:
+    Bloodstream: &SpaceDrugsMetabolism # Euphoria - Cigarette/Pill Compatibility Patch
       effects:
       - !type:ModifyStatusEffect
         effectProto: StatusEffectSeeingRainbow
         type: Add
-        time: 5
+        time: 20 # Euphoria - explicitly described as "illegal", but was tied for being the weakest hallucinogen. Now it's mildly stronger than THC/Weed.
       # DeltaV Additions
       - !type:RollPsionicAbility # DeltaV - Roll for psionics
         conditions:
@@ -370,6 +372,8 @@
           min: 0.25
       - !type:SuppressAddiction
       # END DeltaV
+    Digestion: *SpaceDrugsMetabolism # Euphoria - Pill Compatibility Patch
+    Respiration: *SpaceDrugsMetabolism # Euphoria - Cigarette Compatibility Patch
 
 - type: reagent
   id: Bananadine
