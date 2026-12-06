@@ -130,8 +130,6 @@
     sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
   - type: Clothing
     sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
-  # - type: TypingIndicatorClothing
-  #   proto: lawyer
   - type: WearerGetsExamineText
     thingType: obvious-type-sosha-inspector
 
