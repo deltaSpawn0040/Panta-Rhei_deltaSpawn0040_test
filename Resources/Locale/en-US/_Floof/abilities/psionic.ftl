@@ -16,7 +16,7 @@ objective-issuer-donk-co = [color=orange]Donk Co![/color]
 psionic-power-precognition-sosha-inspector-result-message = You see a valient protector of the working citizen, wearing a helm of name-worthy hardness and a raiment that shines with all of the brightness of the stars.
 role-subtype-sosha-inspector = SOSHA Inspector
 ghost-role-information-sosha-inspector-name = SOSHA Inspector
-ghost-role-information-sosha-inspector-description = You are an inspector from the Solarian Occupational Safety and Health Administration. Yes, it's "Solarian", not "Space". Make sure these idiots don't kill themselves by trying to use radioactive pizza as a means of power generation. Prioritize inspection of departments you deem most at risk of horrible workplace accidents. Kill Michael Schrader on sight.
+ghost-role-information-sosha-inspector-description = You are an inspector from the Solarian Occupational Safety and Health Administration. Yes, it's "Solarian", not "Space". Make sure these idiots don't kill themselves by trying to use radioactive pizza as a means of power generation. Prioritize inspection of departments you deem most at risk of horrible workplace accidents.
 sosha-inspector-round-end-agent-name = SOSHA Inspector
 sosha-inspector-role-greeting = You are a SOSHA Inspector sent to inspect this workplace(s) and look for any and all hazards! Prioritize departments at your discretion.
 roles-antag-sosha-inspector-objective = Examine and judge workplace safety.

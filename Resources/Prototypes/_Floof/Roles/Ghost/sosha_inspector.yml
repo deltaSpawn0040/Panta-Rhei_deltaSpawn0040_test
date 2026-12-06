@@ -16,7 +16,7 @@
   parent: [BaseSOSHAInspectorObjective, BaseSurviveObjective]
   id: SOSHAInspectorSurviveObjective
   name: Inspect the station and live to write your report.
-  description: Beware of handsome engineers.
+  description: Beware of handsome employees.
   components:
   - type: Objective
     icon: #Make this objective's icon a wrench
